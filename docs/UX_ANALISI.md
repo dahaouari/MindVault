@@ -36,16 +36,11 @@
 
 ## 6. Comparació amb YouTube Music
 
-1. **Eficàcia (tasca: reprendre la cançó que deixaves):** **Spotify:** Aconsegueixes reprendre la música immediatament des de la pantalla d'inici. **YouTube Music:** Aconsegueixes reprendre la música, però has de buscar la secció "Escolta de nou".
+| Criteri | Spotify | YouTube Music |
+|---|---|---|
+| Eficàcia (tasca: reprendre la cançó que deixaves) | Aconsegueixes reprendre la música immediatament des de la pantalla d'inici. | Aconsegueixes reprendre la música, però has de buscar la secció "Escolta de nou". |
+| Eficiència (passos necessaris) | 2 clics: Obres l'app i prems Play a la barra inferior. | 3-4 clics: Obres l'app, fas scroll per passar els Mixes i busques la targeta. |
+| Satisfacció (fet observable) | Sensació de control i continuïtat. L'app recorda exactament on eres. | Sensació de sobrecàrrega visual. L'app intenta vendre't nous Mixes abans de deixar-te continuar. |
+| Factor humà (Visibilitat de l'estat) | La Now Playing Bar sempre és visible i accessible des de qualsevol pantalla. | La barra de reproducció a vegades queda tapada per la barra de navegació inferior. |
 
-2. **Eficiència (passos necessaris):** **Spotify:** **2 clics:** Obres l'app i prems Play a la barra inferior o a "Escoltat recentment". **YouTube Music:** **3-4 clics:** Obres l'app, has de fer scroll per passar els "Mixes" automàtics i buscar la targeta a la part inferior.
-
-3. **Satisfacció (fet observable):** **Spotify:** Sensació de control i continuïtat. L'app recorda exactament on eres. **YouTube Music:** Sensació de sobrecàrrega visual. L'app intenta vendre't nous "Mixes" abans de deixar-te continuar el teu.
-
-4. **Factor humà (Visibilitat de l'estat):** **Spotify:** La "Now Playing Bar" (barra inferior) sempre és visible i accessible des de qualsevol pantalla. **YouTube Music:** La barra de reproducció a vegades queda tapada per la barra de navegació inferior o banners promocionals.
-
-**Conclusió:**
-
-Spotify guanya clarament en **eficiència** per a l'usuari recurrent que vol continuar on ho havia deixat. YouTube Music sacrifica aquesta eficiència per prioritzar el **descobriment** (mostrant nous mixes), la qual cosa genera una càrrega cognitiva més alta per a l'usuari que només vol escoltar la seva música. Per a MindVault, aprendrem que si l'usuari vol reprendre una tasca (com editar una nota), no hem de posar-li "banners" pel mig.
-
-**Conclusió:**
+**Conclusió:** Spotify guanya clarament en eficiència per a l'usuari recurrent que vol continuar on ho havia deixat. YouTube Music sacrifica aquesta eficiència per prioritzar el descobriment, la qual cosa genera una càrrega cognitiva més alta. Per a MindVault, aprendrem que si l'usuari vol reprendre una tasca, no hem de posar-li banners pel mig.
